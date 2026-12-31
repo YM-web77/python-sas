@@ -14,7 +14,7 @@ def est_carre_parfait(nombre):
     for i in range(0, nombre+1):
         if i * i == nombre : 
             return True
-        else :
-            return False
+        
+    return False
 
 print(est_carre_parfait(25))
